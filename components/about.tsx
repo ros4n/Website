@@ -29,7 +29,7 @@ export default function About() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="relative aspect-square rounded-lg overflow-hidden"
           >
-            <Image src="/placeholder.svg?height=600&width=600" alt="Your Name" fill className="object-cover" />
+            <Image src="/placeholder.svg?height=600&width=600" alt="Roshan Poudel" fill className="object-cover" />
           </motion.div>
           <motion.div
             initial={{ opacity: 0, x: 20 }}
